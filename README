@@ -12,7 +12,7 @@ git push origin _branch_
 ## Pulling 
 git pull origin _branch_
 
-Most of the time your branch name is main 
+Most of the time your branch name is master
 
 
 # Errors: 
