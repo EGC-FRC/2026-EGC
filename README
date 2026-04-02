@@ -1,0 +1,32 @@
+# Building and Deploying your code 
+Build: ./gradlew build 
+Deploy to robot: ./gradlew deploy
+(make sure you're connected to robot)
+
+# Pushing + pulling from git
+## Pushing 
+git add .
+git commit -m "MESSAGE" 
+git push origin _branch_
+
+## Pulling 
+git pull origin _branch_
+
+Most of the time your branch name is main 
+
+
+# Errors: 
+Read message
+Find where the error is 
+Check syntax
+
+# Programming new things
+1. What is your goal, what are you trying to do (eg. i want to shoot the ball)
+2. How do you achieve your goal (eg. i need to turn the shooter motor on)
+3. program a function to do action (eg. set voltage to shooter motor)
+4. program a command to do goal 
+
+
+
+# Resources
+https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.html
