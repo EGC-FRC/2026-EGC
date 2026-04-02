@@ -4,6 +4,9 @@ Deploy to robot: ./gradlew deploy
 (make sure you're connected to robot)
 
 # Pushing + pulling from git
+To start run the command below in a terminal (CMD) in the folder that you want the code (to go into a folder: cd folder_name)
+git clone https://github.com/EGC-FRC/2026-EGC.git
+
 ## Pushing 
 git add .
 git commit -m "MESSAGE" 
